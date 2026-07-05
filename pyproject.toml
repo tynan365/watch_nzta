@@ -1,0 +1,19 @@
+[project]
+name = "nzta-slot-watcher"
+version = "0.1.0"
+description = "Watch NZTA practical test slots through a Roxy browser profile and notify Telegram."
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28.1",
+    "playwright>=1.54.0",
+    "python-dotenv>=1.1.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
